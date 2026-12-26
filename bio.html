@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About me · Ilia Evdokimov</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/language.js" defer></script>
+    <script src="js/history.js" defer></script>
+</head>
+<body>
+    <main class="bio">
+        <header class="topbar">
+            <a id="back" href="index.html">← Home</a>
+            <div class="languages">
+                <button id="en" lang="en">EN</button>
+                <button id="ru" lang="ru">RU</button>
+            </div>
+        </header>
+        <h1 id="heading">About me</h1>
+
+        <nav class="contents" aria-labelledby="contents-heading">
+            <h2 id="contents-heading"><span lang="en">On this page</span><span lang="ru">На этой странице</span></h2>
+            <a href="#tantor"><time>2023</time> Tantor Labs</a>
+            <a href="#infotecs"><time>2019</time> <span lang="en">InfoTeCS</span><span lang="ru">ИнфоТеКС</span></a>
+        </nav>
+
+        <ol class="history">
+            <li id="tantor">
+                <details open>
+                    <summary>
+                        <span class="ref"><span lang="en">Feb 2023 – Present</span><span lang="ru">Фев 2023 – сейчас</span></span>
+                        <strong><a class="org-link" href="https://tantorlabs.com/" data-en="https://tantorlabs.com/" data-ru="https://tantorlabs.ru/" target="_blank" rel="noopener noreferrer"><span class="org-mark tantor"><img src="icons/tantor.png" alt=""></span><span>Tantor Labs<span aria-hidden="true" class="external"> ↗</span></span></a></strong>
+                    </summary>
+                    <div class="career">
+                        <div id="tantor-senior">
+                            <div class="promotion"><span lang="en">Aug 2025 – Present</span><span lang="ru">Авг 2025 – сейчас</span></div>
+                            <h3><span lang="en">Senior PostgreSQL Software Engineer</span><span lang="ru">Старший разработчик PostgreSQL</span></h3>
+                        </div>
+                        <div>
+                            <div class="period"><span lang="en">Feb 2023 – Aug 2025</span><span lang="ru">Фев 2023 – авг 2025</span></div>
+                            <h3><span lang="en">PostgreSQL Software Engineer</span><span lang="ru">Разработчик PostgreSQL</span></h3>
+                        </div>
+                    </div>
+                </details>
+            </li>
+            <li id="infotecs">
+                <div class="job">
+                    <span class="ref"><span lang="en">Jun 2019 – Feb 2023</span><span lang="ru">Июн 2019 – фев 2023</span></span>
+                    <strong><a class="org-link" href="https://infotecs.ru/" target="_blank" rel="noopener noreferrer"><span class="org-mark infotecs"><img src="icons/infotecs.png" alt=""></span><span><span lang="en">InfoTeCS</span><span lang="ru">ИнфоТеКС</span><span aria-hidden="true" class="external"> ↗</span></span></a></strong>
+                    <div class="career">
+                        <div class="single-role">
+                            <h3><span lang="en">Software Developer · Moscow</span><span lang="ru">Разработчик ПО · Москва</span></h3>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li id="education">
+                <details>
+                    <summary>
+                        <span class="ref">2011 – 2019</span>
+                        <strong><span lang="en">Education</span><span lang="ru">Образование</span></strong>
+                    </summary>
+                    <ol>
+                        <li id="msu-masters">
+                            <details open>
+                                <summary>
+                                    <span class="ref"><span lang="en">Sep 2017 – Jun 2019</span><span lang="ru">Сен 2017 – июн 2019</span></span>
+                                    <strong><a class="org-link" href="https://international.msu.ru/en" data-en="https://international.msu.ru/en" data-ru="https://msu.ru/" target="_blank" rel="noopener noreferrer"><span class="org-mark msu"><img src="icons/msu.png" alt=""></span><span><span lang="en">Lomonosov Moscow State University</span><span lang="ru">МГУ имени М. В. Ломоносова</span><span aria-hidden="true" class="external"> ↗</span></span></a></strong>
+                                    <span class="role"><span lang="en">Master’s in Applied Mathematics and Computer Science</span><span lang="ru">Магистратура · Прикладная математика и информатика</span></span>
+                                </summary>
+                                <p><span lang="en">For my master’s, I specialized in statistical analysis and risk forecasting. In my thesis, I solved an inverse problem in magnetoencephalography using a parabolic model of the head.</span><span lang="ru">В магистратуре я специализировался на статистическом анализе и прогнозировании рисков. В дипломной работе решал обратную задачу анализа магнитоэнцефалограмм с помощью параболической модели головы.</span></p>
+                            </details>
+                        </li>
+                        <li id="msu-bachelors">
+                            <details open>
+                                <summary>
+                                    <span class="ref"><span lang="en">Sep 2013 – Jun 2017</span><span lang="ru">Сен 2013 – июн 2017</span></span>
+                                    <strong><a class="org-link" href="https://international.msu.ru/en" data-en="https://international.msu.ru/en" data-ru="https://msu.ru/" target="_blank" rel="noopener noreferrer"><span class="org-mark msu"><img src="icons/msu.png" alt=""></span><span><span lang="en">Lomonosov Moscow State University</span><span lang="ru">МГУ имени М. В. Ломоносова</span><span aria-hidden="true" class="external"> ↗</span></span></a></strong>
+                                    <span class="role"><span lang="en">Bachelor’s in Applied Mathematics and Computer Science</span><span lang="ru">Бакалавриат · Прикладная математика и информатика</span></span>
+                                </summary>
+                                <p><span lang="en">At MSU, I studied mathematical and computational methods for solving problems in the natural sciences. My thesis explored how to recover elastic parameters from scattered compressional and shear waves.</span><span lang="ru">В МГУ я изучал математические и компьютерные методы решения задач естествознания. В дипломной работе исследовал, как восстановить параметры упругости среды по рассеянным продольным и поперечным волнам.</span></p>
+                            </details>
+                        </li>
+                        <li id="lyceum">
+                            <details open>
+                                <summary>
+                                    <span class="ref"><span lang="en">Sep 2011</span><span lang="ru">Сен 2011</span></span>
+                                    <strong><a class="org-link" href="https://lycu1580.mskobr.ru/" target="_blank" rel="noopener noreferrer"><span class="org-mark lyceum"><img src="icons/lyceum.png" alt=""></span><span><span lang="en">Lyceum No. 1580</span><span lang="ru">Лицей № 1580</span><span aria-hidden="true" class="external"> ↗</span></span></a></strong>
+                                    <span class="role"><span lang="en">Bauman Moscow State Technical University</span><span lang="ru">При МГТУ им. Н. Э. Баумана</span></span>
+                                </summary>
+                                <p><span lang="en">In September 2011, I started at Lyceum No. 1580, where I studied mathematics, physics and computer science in depth.</span><span lang="ru">В сентябре 2011 года я поступил в лицей № 1580 при Бауманке. Там я углублённо изучал математику, физику и информатику.</span></p>
+                            </details>
+                        </li>
+                    </ol>
+                </details>
+            </li>
+        </ol>
+    </main>
+</body>
+</html>

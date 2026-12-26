@@ -1,27 +1,52 @@
 
 const translations = {
     en: {
-        status: "● WORK IN PROGRESS",
+        copyLabel: "Copy email address",
+        copied: "Copied!",
         name: "Ilia Evdokimov",
         profession: "PostgreSQL Contributor · Database Internals",
-        heading: "Coming soon.",
-        description: "My personal website is currently under development."
+        heading: "About me",
+        articles: "Articles",
+        feedback: "Spotted an error on the site? Email me at",
+        places: "Places I’ve been",
+        overview: "World map",
+        posts: "Posts",
+        empty: "No publications yet.",
+        back: "← Home",
+        description: "I contribute to PostgreSQL, focusing on database internals, query optimization, and performance."
     },
     ru: {
-        status: "● В ПРОЦЕССЕ РАЗРАБОТКИ",
+        copyLabel: "Скопировать почту",
+        copied: "Скопировано!",
         name: "Илья Евдокимов",
         profession: "Контрибьютор PostgreSQL · Разработка СУБД",
-        heading: "Скоро открытие.",
-        description: "Мой персональный сайт находится в разработке."
+        heading: "Обо мне",
+        articles: "Статьи",
+        feedback: "Заметили ошибку или неточность на сайте? Напишите мне на",
+        places: "Где я был",
+        overview: "Вся карта",
+        posts: "Посты",
+        empty: "Публикаций пока нет.",
+        back: "← На главную",
+        description: "Я участвую в разработке PostgreSQL, специализируюсь на внутреннем устройстве СУБД, оптимизации запросов и производительности."
     }
 };
 
 function setLanguage(language) {
     document.documentElement.lang = language;
+    const { heading, name } = translations[language];
 
     for (const [id, value] of Object.entries(translations[language])) {
-        document.getElementById(id).textContent = value;
+        const element = document.getElementById(id);
+        if (element) element.textContent = value;
     }
+
+    for (const link of document.querySelectorAll("a[data-en][data-ru]")) {
+        link.href = link.dataset[language];
+    }
+
+    const title = document.querySelector("h1")?.innerText || heading;
+    document.title = title === name ? name : `${title} · ${name}`;
 
     document.getElementById("en").classList.toggle("active", language === "en");
     document.getElementById("ru").classList.toggle("active", language === "ru");
